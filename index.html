@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>大學舞蹈社</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero" id="hero">
+    <video class="hero-video" autoplay muted loop playsinline>
+      <source src="" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1 class="hero-title">舞出你的靈魂，跳出你的態度。</h1>
+      <p class="hero-sub">年度舞展 x 街頭熱舞 x 零基礎歡迎</p>
+      <div class="hero-ctas">
+        <a class="btn primary" href="#schedule">立即加入我們</a>
+        <a class="btn ghost" href="#gallery">觀看最新舞展</a>
+      </div>
+      <button id="themeToggle" class="theme-toggle" aria-label="切換主題">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="container about">
+      <h2>關於我們</h2>
+      <p>我們是一群熱愛舞蹈的學生，曲風包含 Hip-Hop、Jazz、Popping、Locking、Urban 等。零基礎新生也歡迎加入，社團宗旨是讓每個人都能找到屬於自己的節奏與舞台。</p>
+    </section>
+
+    <section id="schedule" class="container schedule">
+      <h2>課表 & 課程</h2>
+      <div class="week-tabs" role="tablist">
+        <button class="day-btn" data-day="Mon">一</button>
+        <button class="day-btn" data-day="Tue">二</button>
+        <button class="day-btn" data-day="Wed">三</button>
+        <button class="day-btn" data-day="Thu">四</button>
+        <button class="day-btn" data-day="Fri">五</button>
+      </div>
+      <div id="daySchedule" class="day-schedule" aria-live="polite"></div>
+
+      <h3>曲風探索器</h3>
+      <div id="genres" class="genres"></div>
+      <div id="genreDetail" class="genre-detail hidden"></div>
+    </section>
+
+    <section id="gallery" class="container gallery">
+      <h2>精彩舞台</h2>
+      <div class="video-embed">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/ScMzIvxBSi4" title="YouTube video" frameborder="0" allowfullscreen></iframe>
+      </div>
+      <div class="photo-grid">
+        <div class="photo" style="background-image:url('')"></div>
+        <div class="photo" style="background-image:url('')"></div>
+        <div class="photo" style="background-image:url('')"></div>
+      </div>
+    </section>
+
+    <section id="news" class="container news">
+      <h2>最新消息與活動</h2>
+      <div class="news-list">
+        <article class="news-card">
+          <h4>暑訓報名開放</h4>
+          <p>暑訓將於 7/15 開始，歡迎參加。 <a href="#">報名連結</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h2>聯絡我們 & FAQ</h2>
+      <div class="faq">
+        <details>
+          <summary>沒學過可以加入嗎？</summary>
+          <p>可以！我們有零基礎班與教學體系，歡迎新生報名體驗課。</p>
+        </details>
+        <details>
+          <summary>需要準備什麼衣服？</summary>
+          <p>建議穿運動服、運動鞋與水瓶。課程會註明特殊需求。</p>
+        </details>
+      </div>
+      <div class="socials">
+        <a href="#" aria-label="Instagram" class="social">IG</a>
+        <a href="#" aria-label="Facebook" class="social">FB</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 大學舞蹈社 • 保持跳動</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
